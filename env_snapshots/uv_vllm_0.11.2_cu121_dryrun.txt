@@ -1,0 +1,8 @@
+Using Python 3.10.20 environment at: /share/home/kongwt5/.conda/envs/opensearch-vl-teacher
+  × No solution found when resolving dependencies:
+  ╰─▶ Because there is no version of torch==2.9.0 and vllm==0.11.2 depends on
+      torch==2.9.0, we can conclude that vllm==0.11.2 cannot be used.
+      And because you require vllm==0.11.2, we can conclude that your
+      requirements are unsatisfiable.
+
+ERROR conda.cli.main_run:execute(124): `conda run uv pip install --dry-run --torch-backend cu121 --index-url https://pypi.org/simple vllm==0.11.2` failed. (See above for error)

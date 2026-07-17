@@ -1,0 +1,130 @@
+ERROR: Ignored the following versions that require a different python version: 0.52.0 Requires-Python >=3.6,<3.9; 0.52.0rc3 Requires-Python >=3.6,<3.9; 0.53.0 Requires-Python >=3.6,<3.10; 0.53.0rc1.post1 Requires-Python >=3.6,<3.10; 0.53.0rc2 Requires-Python >=3.6,<3.10; 0.53.0rc3 Requires-Python >=3.6,<3.10; 0.53.1 Requires-Python >=3.6,<3.10; 0.54.0 Requires-Python >=3.7,<3.10; 0.54.0rc2 Requires-Python >=3.7,<3.10; 0.54.0rc3 Requires-Python >=3.7,<3.10; 0.54.1 Requires-Python >=3.7,<3.10; 1.16.0 Requires-Python >=3.11; 1.16.0rc1 Requires-Python >=3.11; 1.16.0rc2 Requires-Python >=3.11; 1.16.1 Requires-Python >=3.11; 1.16.2 Requires-Python >=3.11; 1.16.3 Requires-Python >=3.11; 1.17.0 Requires-Python >=3.11; 1.17.0rc1 Requires-Python >=3.11; 1.17.0rc2 Requires-Python >=3.11; 1.17.1 Requires-Python >=3.11; 1.18.0 Requires-Python >=3.12; 1.18.0rc1 Requires-Python >=3.12; 1.18.0rc2 Requires-Python >=3.12; 1.6.2 Requires-Python >=3.7,<3.10; 1.6.3 Requires-Python >=3.7,<3.10; 1.7.0 Requires-Python >=3.7,<3.10; 1.7.1 Requires-Python >=3.7,<3.10
+ERROR: Could not find a version that satisfies the requirement torch==2.9.0 (from vllm) (from versions: 1.11.0, 1.12.0, 1.12.1, 1.13.0, 1.13.1, 2.0.0, 2.0.1, 2.1.0, 2.1.1, 2.1.2, 2.2.0, 2.2.1, 2.2.2, 2.3.0, 2.3.1, 2.4.0, 2.4.1, 2.5.0, 2.5.1, 2.6.0)
+ERROR: No matching distribution found for torch==2.9.0
+
+ERROR conda.cli.main_run:execute(124): `conda run python -m pip install --dry-run --report env_snapshots/vllm_0.11.2_dryrun_report.json vllm==0.11.2` failed. (See above for error)
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting vllm==0.11.2
+  Downloading vllm-0.11.2-cp38-abi3-manylinux1_x86_64.whl (370.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 370.3/370.3 MB 3.7 MB/s  0:01:33
+Requirement already satisfied: regex in /share/home/kongwt5/.conda/envs/opensearch-vl-teacher/lib/python3.10/site-packages (from vllm==0.11.2) (2026.5.9)
+Collecting cachetools (from vllm==0.11.2)
+  Downloading cachetools-7.1.4-py3-none-any.whl (16 kB)
+Requirement already satisfied: psutil in /share/home/kongwt5/.conda/envs/opensearch-vl-teacher/lib/python3.10/site-packages (from vllm==0.11.2) (7.2.2)
+Requirement already satisfied: sentencepiece in /share/home/kongwt5/.conda/envs/opensearch-vl-teacher/lib/python3.10/site-packages (from vllm==0.11.2) (0.2.0)
+Requirement already satisfied: numpy in /share/home/kongwt5/.conda/envs/opensearch-vl-teacher/lib/python3.10/site-packages (from vllm==0.11.2) (2.2.6)
+Requirement already satisfied: requests>=2.26.0 in /share/home/kongwt5/.conda/envs/opensearch-vl-teacher/lib/python3.10/site-packages (from vllm==0.11.2) (2.34.2)
+Requirement already satisfied: tqdm in /share/home/kongwt5/.conda/envs/opensearch-vl-teacher/lib/python3.10/site-packages (from vllm==0.11.2) (4.68.3)
+Collecting blake3 (from vllm==0.11.2)
+  Downloading blake3-1.0.9-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (387 kB)
+Collecting py-cpuinfo (from vllm==0.11.2)
+  Using cached py_cpuinfo-9.0.0-py3-none-any.whl (22 kB)
+Collecting transformers<5,>=4.56.0 (from vllm==0.11.2)
+  Downloading transformers-4.57.6-py3-none-any.whl (12.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 4.1 MB/s  0:00:02
+Requirement already satisfied: tokenizers>=0.21.1 in /share/home/kongwt5/.conda/envs/opensearch-vl-teacher/lib/python3.10/site-packages (from vllm==0.11.2) (0.22.2)
+Requirement already satisfied: protobuf in /share/home/kongwt5/.conda/envs/opensearch-vl-teacher/lib/python3.10/site-packages (from vllm==0.11.2) (6.33.5)
+Collecting fastapi>=0.115.0 (from fastapi[standard]>=0.115.0->vllm==0.11.2)
+  Downloading fastapi-0.138.0-py3-none-any.whl (126 kB)
+Collecting aiohttp (from vllm==0.11.2)
+  Downloading aiohttp-3.14.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 5.0 MB/s  0:00:00
+Collecting openai>=1.99.1 (from vllm==0.11.2)
+  Downloading openai-2.44.0-py3-none-any.whl (1.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 6.8 MB/s  0:00:00
+Collecting pydantic>=2.12.0 (from vllm==0.11.2)
+  Downloading pydantic-2.13.4-py3-none-any.whl (472 kB)
+Collecting prometheus_client>=0.18.0 (from vllm==0.11.2)
+  Downloading prometheus_client-0.25.0-py3-none-any.whl (64 kB)
+Requirement already satisfied: pillow in /share/home/kongwt5/.conda/envs/opensearch-vl-teacher/lib/python3.10/site-packages (from vllm==0.11.2) (12.2.0)
+Collecting prometheus-fastapi-instrumentator>=7.0.0 (from vllm==0.11.2)
+  Downloading prometheus_fastapi_instrumentator-8.0.2-py3-none-any.whl (20 kB)
+Collecting tiktoken>=0.6.0 (from vllm==0.11.2)
+  Downloading tiktoken-0.13.0.tar.gz (38 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting lm-format-enforcer==0.11.3 (from vllm==0.11.2)
+  Downloading lm_format_enforcer-0.11.3-py3-none-any.whl (45 kB)
+Collecting llguidance<1.4.0,>=1.3.0 (from vllm==0.11.2)
+  Downloading llguidance-1.3.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 4.2 MB/s  0:00:00
+Collecting outlines_core==0.2.11 (from vllm==0.11.2)
+  Downloading outlines_core-0.2.11-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 4.6 MB/s  0:00:00
+Collecting diskcache==5.6.3 (from vllm==0.11.2)
+  Downloading diskcache-5.6.3-py3-none-any.whl (45 kB)
+Collecting lark==1.2.2 (from vllm==0.11.2)
+  Downloading lark-1.2.2-py3-none-any.whl (111 kB)
+Collecting xgrammar==0.1.25 (from vllm==0.11.2)
+  Downloading xgrammar-0.1.25-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (8.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.7/8.7 MB 4.3 MB/s  0:00:02
+Requirement already satisfied: typing_extensions>=4.10 in /share/home/kongwt5/.conda/envs/opensearch-vl-teacher/lib/python3.10/site-packages (from vllm==0.11.2) (4.15.0)
+Requirement already satisfied: filelock>=3.16.1 in /share/home/kongwt5/.conda/envs/opensearch-vl-teacher/lib/python3.10/site-packages (from vllm==0.11.2) (3.29.0)
+Collecting partial-json-parser (from vllm==0.11.2)
+  Using cached partial_json_parser-0.2.1.1.post7-py3-none-any.whl (10 kB)
+Collecting pyzmq>=25.0.0 (from vllm==0.11.2)
+  Downloading pyzmq-27.1.0.tar.gz (281 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting msgspec (from vllm==0.11.2)
+  Downloading msgspec-0.21.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (222 kB)
+Collecting gguf>=0.13.0 (from vllm==0.11.2)
+  Downloading gguf-0.19.0-py3-none-any.whl (118 kB)
+Collecting mistral_common>=1.8.5 (from mistral_common[image]>=1.8.5->vllm==0.11.2)
+  Downloading mistral_common-1.11.4-py3-none-any.whl (6.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 3.9 MB/s  0:00:01
+Collecting opencv-python-headless>=4.11.0 (from vllm==0.11.2)
+  Downloading opencv_python_headless-4.13.0.92-cp37-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (56.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 56.0/56.0 MB 4.0 MB/s  0:00:13
+Requirement already satisfied: pyyaml in /share/home/kongwt5/.conda/envs/opensearch-vl-teacher/lib/python3.10/site-packages (from vllm==0.11.2) (6.0.3)
+Requirement already satisfied: einops in /share/home/kongwt5/.conda/envs/opensearch-vl-teacher/lib/python3.10/site-packages (from vllm==0.11.2) (0.8.2)
+Collecting compressed-tensors==0.12.2 (from vllm==0.11.2)
+  Downloading compressed_tensors-0.12.2-py3-none-any.whl (183 kB)
+Collecting depyf==0.20.0 (from vllm==0.11.2)
+  Downloading depyf-0.20.0-py3-none-any.whl (39 kB)
+Collecting cloudpickle (from vllm==0.11.2)
+  Downloading cloudpickle-3.1.2-py3-none-any.whl (22 kB)
+Collecting watchfiles (from vllm==0.11.2)
+  Downloading watchfiles-1.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (457 kB)
+Collecting python-json-logger (from vllm==0.11.2)
+  Downloading python_json_logger-4.1.0-py3-none-any.whl (15 kB)
+Collecting scipy (from vllm==0.11.2)
+  Using cached scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.7 MB)
+Collecting ninja (from vllm==0.11.2)
+  Using cached ninja-1.13.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (180 kB)
+Collecting pybase64 (from vllm==0.11.2)
+  Downloading pybase64-1.4.3-cp310-cp310-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl (68 kB)
+Collecting cbor2 (from vllm==0.11.2)
+  Downloading cbor2-6.1.2.tar.gz (86 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting setproctitle (from vllm==0.11.2)
+  Downloading setproctitle-1.3.7-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (31 kB)
+Collecting openai-harmony>=0.0.3 (from vllm==0.11.2)
+  Downloading openai_harmony-0.0.8-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 6.0 MB/s  0:00:00
+Collecting anthropic==0.71.0 (from vllm==0.11.2)
+  Downloading anthropic-0.71.0-py3-none-any.whl (355 kB)
+Collecting model-hosting-container-standards<1.0.0 (from vllm==0.11.2)
+  Downloading model_hosting_container_standards-0.1.16-py3-none-any.whl (125 kB)
+Collecting numba==0.61.2 (from vllm==0.11.2)
+  Downloading numba-0.61.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (3.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.8/3.8 MB 5.0 MB/s  0:00:00
+Collecting ray>=2.48.0 (from ray[cgraph]>=2.48.0->vllm==0.11.2)
+  Using cached ray-2.55.1-cp310-cp310-manylinux2014_x86_64.whl (73.6 MB)
+INFO: pip is looking at multiple versions of vllm to determine which version is compatible with other requirements. This could take a while.
+

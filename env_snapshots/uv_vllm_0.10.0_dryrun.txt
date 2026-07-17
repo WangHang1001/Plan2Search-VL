@@ -1,0 +1,10 @@
+Using Python 3.10.20 environment at: /share/home/kongwt5/.conda/envs/opensearch-vl-teacher
+  × No solution found when resolving dependencies:
+  ╰─▶ Because torch==2.7.1 has no wheels with a matching platform tag (e.g.,
+      `manylinux_2_17_x86_64`) and vllm==0.10.0 depends on torch==2.7.1, we
+      can conclude that vllm==0.10.0 cannot be used.
+      And because you require vllm==0.10.0, we can conclude that your
+      requirements are unsatisfiable.
+
+hint: Wheels are available for `torch` (v2.7.1) on the following platforms: `manylinux_2_28_aarch64`, `manylinux_2_28_x86_64`, `macosx_11_0_arm64`, `win_amd64`
+ERROR conda.cli.main_run:execute(124): `conda run uv pip install --dry-run --index-url https://pypi.org/simple vllm==0.10.0` failed. (See above for error)

@@ -1,0 +1,11 @@
+Using Python 3.10.20 environment at: /share/home/kongwt5/.conda/envs/opensearch-vl-teacher
+  × No solution found when resolving dependencies:
+  ╰─▶ Because xgrammar{platform_machine == 'x86_64'}==0.1.11 has no wheels
+      with a matching platform tag (e.g., `manylinux_2_17_x86_64`) and
+      vllm==0.7.3 depends on xgrammar{platform_machine == 'x86_64'}==0.1.11,
+      we can conclude that vllm==0.7.3 cannot be used.
+      And because you require vllm==0.7.3, we can conclude that your
+      requirements are unsatisfiable.
+
+hint: Wheels are available for `xgrammar` (v0.1.11) on the following platforms: `manylinux_2_27_x86_64`, `manylinux_2_28_x86_64`, `macosx_10_15_x86_64`, `macosx_13_0_arm64`
+ERROR conda.cli.main_run:execute(124): `conda run uv pip install --dry-run --index-url https://pypi.org/simple vllm==0.7.3` failed. (See above for error)
